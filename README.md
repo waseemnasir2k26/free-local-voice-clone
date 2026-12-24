@@ -37,7 +37,7 @@ This is the voice pipeline we run at [SkynetLabs](https://skynetjoe.com) for two
 - **Your voice never leaves your machine.** The reference clip and every script stay on your disk. Nothing is uploaded anywhere.
 - **Unlimited retakes.** Change one word, re-voice the line, pay nothing. This changes how you write: you stop rationing edits.
 - **Many voices, one show.** Write `zoya: ...` and `chacha: ...` in a script and each line is voiced by the right clone.
-- **Works where cards do not.** No international card, no dollar subscription, no payment gateway. Built by a team in Pakistan and Bali for people in the same spot.
+- **Works where cards do not.** No international card, no dollar subscription, no payment gateway. Built by one developer working between Pakistan and Bali, for people in the same spot.
 - **English, Urdu and Roman Urdu are tested in production**, mixed in the same sentence. The model card lists about 100 languages; we have not tested the others.
 
 ## Is this a real ElevenLabs alternative?
@@ -135,7 +135,7 @@ The model is the hard part and it is not ours. What we add is the boring layer w
 - **Length gate.** Every take is checked against how long that sentence should take to say. Clipped and looping takes are thrown out and retried.
 - **One model load per voice.** Lines are batched so the 5 GB model loads once, not once per sentence.
 - **Whisper QC.** Each take is transcribed and compared with the script. You listen to the three flagged lines, not all 300.
-- **Joins that do not sound like AI.** Edge trim and a short fade on every take, natural pauses, a longer pause on speaker change, and quiet room tone under the track. Pure digital silence between sentences is the fastest way to get caught.
+- **Joins that do not sound like AI.** Edge trim and a short fade on every take, natural pauses, a longer pause on speaker change, and quiet room tone under the track. Pure digital silence between sentences sounds unnatural.
 - **Pronunciation table.** `n8n` becomes "N, eight, N" before the model sees it. Add your own brand names in a JSON file.
 - **Polite to your laptop.** Runs at below-normal priority with three threads, so you can keep working while it voices.
 
