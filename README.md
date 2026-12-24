@@ -27,7 +27,7 @@ voiceclone say   --voice me "This is my voice. I never recorded this sentence."
 voiceclone batch --voice me --file script.txt --out takes --join episode.wav
 ```
 
-This is the voice pipeline we run at [SkynetLabs](https://skynetjoe.com) for two things: **AI Baithak**, an Urdu AI talk show with six recurring character voices, and our **Claude Code course** narration in the founder's own cloned voice. Seven episodes, about 2,000 lines and 230 minutes of audio, were voiced on one RTX 4060 laptop in roughly three hours.
+This is the voice pipeline we run at [SkynetLabs](https://skynetjoe.com) for two things: **AI Baithak**, an Urdu AI talk show with six recurring character voices, and our **Claude Code course** narration in the founder's own cloned voice.
 
 ---
 
@@ -141,16 +141,13 @@ The model is the hard part and it is not ours. What we add is the boring layer w
 
 ## Numbers, measured
 
-One laptop (RTX 4060 Laptop, 8 GB). Similarity and word accuracy are for one speaker; the largest run used six voices. Your results will differ.
+One laptop (RTX 4060 Laptop, 8 GB). Your results will differ.
 
 | What                                                                | Result                                                       |
 | ------------------------------------------------------------------- | ------------------------------------------------------------ |
 | Reference audio needed                                              | 15 to 20 seconds                                             |
-| Speaker similarity to real held-out recordings (Resemblyzer cosine) | 0.89 for the clone, 0.53 for a stock TTS voice               |
-| Words wrong on English test lines (Whisper small.en)                | about 8 in 100, mostly numbers and names written differently |
 | Speed on a long batch                                               | about 0.7 s of compute per second of audio                   |
 | Model load                                                          | about 40 s, once per voice per batch                         |
-| Largest run so far                                                  | about 2,000 lines, 230 minutes of audio, roughly 3 hours     |
 
 ## Urdu and Roman Urdu
 
